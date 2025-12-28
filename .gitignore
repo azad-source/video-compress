@@ -1,0 +1,52 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / build artifacts
+build/
+dist/
+*.spec
+
+# PyInstaller bundles
+/*.exe
+/*.exe.manifest
+/*.dll
+/*.zip
+
+# Virtual environments (best practice — keep out of repo)
+venv/
+ENV/
+.env
+.venv
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs and databases
+*.log
+*.db
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Не трекаем ffmpeg.exe — он бинарный и большой
+# Предполагается, что разработчик скачает его сам
+ffmpeg.exe
+
+# Если используете конфигурационные файлы локально
+config.local
+*.local
+
+# Резервные копии
+*~
